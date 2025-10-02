@@ -1,0 +1,183 @@
+/* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap');
+
+:root {
+    --primary-color: #fce4ec; /* Rosa claro */
+    --secondary-color: #f8bbd0; /* Rosa médio */
+    --accent-color: #e91e63; /* Rosa vibrante */
+    --text-color: #333;
+    --white-color: #fff;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    overflow: hidden;
+    padding: 0 20px;
+}
+
+header {
+    background: var(--white-color);
+    padding: 20px 0;
+    border-bottom: 3px solid var(--secondary-color);
+    text-align: center;
+}
+
+header .logo {
+    width: 150px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-family: 'Pacifico', cursive;
+    color: var(--accent-color);
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+nav ul {
+    padding: 0;
+    list-style: none;
+    background: var(--accent-color);
+    text-align: center;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--white-color);
+    padding: 15px 25px;
+    display: block;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover {
+    background: #d81b60; /* Tom mais escuro do rosa vibrante */
+}
+
+main {
+    padding: 30px 0;
+}
+
+.cardapio-section {
+    background: var(--white-color);
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px var(--shadow-color);
+}
+
+.cardapio-section h2 {
+    color: var(--accent-color);
+    text-align: center;
+    font-family: 'Pacifico', cursive;
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 10px;
+}
+
+.cardapio-categoria {
+    margin-bottom: 25px;
+}
+
+.cardapio-categoria h3 {
+    background: var(--secondary-color);
+    color: var(--accent-color);
+    padding: 12px;
+    border-radius: 5px;
+    margin-top: 0;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.cardapio-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px dashed #ccc;
+}
+
+.cardapio-item:last-child {
+    border-bottom: none;
+}
+
+.item-nome {
+    font-weight: bold;
+    color: #555;
+}
+
+.item-preco {
+    font-weight: bold;
+    color: var(--accent-color);
+}
+
+.item-descricao {
+    font-size: 0.9em;
+    color: #777;
+    margin-left: 10px;
+}
+
+footer {
+    background: var(--secondary-color);
+    color: var(--text-color);
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 30px;
+}
+
+footer h3 {
+    color: var(--accent-color);
+    font-family: 'Pacifico', cursive;
+    margin-top: 0;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 1.1rem;
+}
+
+footer a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    nav ul li {
+        display: block;
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .container {
+        width: 100%;
+        padding: 0 10px;
+    }
+}
